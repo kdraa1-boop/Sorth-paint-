@@ -1,0 +1,295 @@
+
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sorth Paint — Wall Colour Manufacturer</title>
+  <meta name="description" content="Sorth Paint — Manufacturer of premium wall colours. Browse products, technical specs, and contact us for samples and bulk orders." />
+  <meta name="theme-color" content="#f7a82b">
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+  <style>
+    :root{
+      --accent:#f7a82b;
+      --dark:#16324f;
+      --muted:#6b7280;
+      --card:#ffffff;
+      --bg:#f5f7fb;
+      --radius:14px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--dark);line-height:1.45}
+    header{background:linear-gradient(90deg,var(--accent),#ffb86b);color:white;padding:22px 24px;border-bottom-left-radius:18px;border-bottom-right-radius:18px}
+    .container{max-width:1100px;margin:0 auto;padding:22px}
+    nav{display:flex;gap:18px;align-items:center}
+    .logo{font-weight:700;letter-spacing:0.6px}
+    .navlinks{margin-left:auto;display:flex;gap:12px}
+    .navlinks a{color:white;text-decoration:none;padding:8px 12px;border-radius:10px;font-weight:600}
+    .navlinks a:hover{background:rgba(255,255,255,0.12)}
+    main{padding:28px 16px}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center}
+    .hero-card{background:linear-gradient(180deg,white, #fffaf0);padding:22px;border-radius:18px;box-shadow:0 6px 20px rgba(16,24,40,0.06)}
+    h1{margin:0 0 12px;font-size:34px}
+    p.lead{margin:0 0 18px;color:var(--muted)}
+    .cta{display:inline-block;background:var(--dark);color:white;padding:12px 16px;border-radius:12px;text-decoration:none;font-weight:700}/* product grid */
+.grid{display:grid;gap:18px}
+.products .grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(16,24,40,0.04)}
+.swatch{height:80px;border-radius:10px;margin-bottom:12px}
+.product-title{font-weight:700;margin:6px 0}
+.product-desc{font-size:14px;color:var(--muted);margin-bottom:12px}
+.btn{display:inline-block;padding:8px 12px;border-radius:10px;text-decoration:none;border:1px solid #e6e9ef;font-weight:700}
+
+/* about & features */
+.about{display:grid;grid-template-columns:1fr 320px;gap:20px;align-items:start}
+.feature{display:flex;gap:12px;align-items:flex-start}
+.feature .dot{width:46px;height:46px;border-radius:10px;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(16,24,40,0.04)}
+
+/* contact */
+form{display:grid;gap:12px}
+input,textarea,select{padding:12px;border-radius:10px;border:1px solid #e6e9ef;font-size:14px}
+.row{display:flex;gap:12px}
+.row > *{flex:1}
+
+footer{padding:28px 16px;background:transparent;color:var(--muted)}
+
+/* responsive */
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr}
+  .about{grid-template-columns:1fr}
+  .navlinks{display:none}
+}
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">Sorth Paint</div>
+        <div class="navlinks">
+          <a href="#home">Home</a>
+          <a href="#products">Products</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>  <main class="container">
+    <!-- SPA-style navigation: pages are sections shown/hidden by JS based on location.hash --><section id="home" class="page">
+  <div class="hero">
+    <div class="hero-card">
+      <h1>Premium Wall Colours — Made by Sorth Paint</h1>
+      <p class="lead">Durable, vibrant, low-odour wall paints for homes, offices and commercial spaces. Manufactured with quality pigments and industry-grade binders.</p>
+      <a class="cta" href="#products">Browse Products</a>
+      <div style="height:18px"></div>
+      <div class="card" style="display:flex;gap:12px;align-items:center">
+        <div style="width:68px;height:68px;border-radius:10px;background:linear-gradient(135deg,#ffd3a5,#ff6b6b)"></div>
+        <div>
+          <div style="font-weight:700">Request Free Sample</div>
+          <div style="color:var(--muted);font-size:14px">Get colour chips and trial-size cans for approval before bulk orders.</div>
+        </div>
+      </div>
+    </div>
+
+    <aside>
+      <div class="card" style="padding:18px">
+        <h3 style="margin:0 0 8px">Quick Specs</h3>
+        <ul style="margin:0 0 8px 18px;color:var(--muted)">
+          <li>Low VOC formulas</li>
+          <li>Washable finish</li>
+          <li>Coverage: 10–12 m² / litre</li>
+          <li>Available in 1000+ colours</li>
+        </ul>
+        <a class="btn" href="#contact">Get a Quote</a>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section id="products" class="page" style="margin-top:26px">
+  <h2 style="margin-top:0">Our Products</h2>
+  <p class="lead">Choose from a wide range of interior wall paints and primers.</p>
+  <div class="products">
+    <div class="grid">
+      <!-- Product 1 -->
+      <div class="card">
+        <div class="swatch" style="background:linear-gradient(135deg,#fceabb,#f8b500)"></div>
+        <div class="product-title">Sorth Matte Interior</div>
+        <div class="product-desc">Smooth, non-reflective finish for living rooms and bedrooms. Excellent coverage and touch-up retention.</div>
+        <div style="display:flex;gap:8px">
+          <a class="btn" href="#services" onclick="openProduct('Sorth Matte Interior')">Details</a>
+          <a class="btn" href="mailto:sales@sorthpaint.com?subject=Sample%20Request:%20Sorth%20Matte%20Interior">Request Sample</a>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="card">
+        <div class="swatch" style="background:linear-gradient(135deg,#a8edea,#fed6e3)"></div>
+        <div class="product-title">Sorth Premium Silk</div>
+        <div class="product-desc">Slight sheen, easy to clean — ideal for kitchens, corridors and high-traffic areas.</div>
+        <div style="display:flex;gap:8px">
+          <a class="btn" href="#services" onclick="openProduct('Sorth Premium Silk')">Details</a>
+          <a class="btn" href="mailto:sales@sorthpaint.com?subject=Sample%20Request:%20Sorth%20Premium%20Silk">Request Sample</a>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="card">
+        <div class="swatch" style="background:linear-gradient(135deg,#89f7fe,#66a6ff)"></div>
+        <div class="product-title">Sorth WeatherGuard</div>
+        <div class="product-desc">Exterior wall paint with UV and moisture resistance. Long-lasting colour retention for facades.</div>
+        <div style="display:flex;gap:8px">
+          <a class="btn" href="#services" onclick="openProduct('Sorth WeatherGuard')">Details</a>
+          <a class="btn" href="mailto:sales@sorthpaint.com?subject=Sample%20Request:%20Sorth%20WeatherGuard">Request Sample</a>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="card">
+        <div class="swatch" style="background:linear-gradient(135deg,#d4fc79,#96e6a1)"></div>
+        <div class="product-title">Sorth Primer Plus</div>
+        <div class="product-desc">High-adhesion primer for difficult surfaces. Improves topcoat coverage and finish.</div>
+        <div style="display:flex;gap:8px">
+          <a class="btn" href="#services" onclick="openProduct('Sorth Primer Plus')">Details</a>
+          <a class="btn" href="mailto:sales@sorthpaint.com?subject=Sample%20Request:%20Sorth%20Primer%20Plus">Request Sample</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="about" class="page" style="margin-top:32px">
+  <h2>About Sorth Paint</h2>
+  <div class="about" style="margin-top:12px">
+    <div>
+      <p class="lead">Sorth Paint is a family-owned manufacturer producing environmentally responsible wall colours since 2005. We blend modern chemistry with sustainable raw materials to deliver quality and safety.</p>
+
+      <div class="feature">
+        <div class="dot">🏭</div>
+        <div>
+          <div style="font-weight:700">In-house Manufacturing</div>
+          <div style="color:var(--muted)">Complete quality control from pigment mixing to packaging.</div>
+        </div>
+      </div>
+
+      <div class="feature" style="margin-top:12px">
+        <div class="dot">🌿</div>
+        <div>
+          <div style="font-weight:700">Sustainability</div>
+          <div style="color:var(--muted)">Low VOC formulas and responsible sourcing practices.</div>
+        </div>
+      </div>
+    </div>
+
+    <aside class="card">
+      <h3 style="margin-top:0">Factory & Services</h3>
+      <p style="color:var(--muted)">B2B & retail packaging, private label manufacturing, technical support and colour matching services.</p>
+      <a class="btn" href="#contact">Contact Sales</a>
+    </aside>
+  </div>
+</section>
+
+<section id="services" class="page" style="margin-top:32px">
+  <h2>Services</h2>
+  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:12px">
+    <div class="card">
+      <h3 style="margin:0 0 8px">Private Label Manufacturing</h3>
+      <p class="product-desc">Small to large volume private labeling — we handle formulation, filling and packaging to your brand specs.</p>
+    </div>
+    <div class="card">
+      <h3 style="margin:0 0 8px">Colour Matching & R&D</h3>
+      <p class="product-desc">Precise colour matching from physical samples and ongoing R&D for specialised performance paints.</p>
+    </div>
+    <div class="card">
+      <h3 style="margin:0 0 8px">Technical Support</h3>
+      <p class="product-desc">On-site advice, application guides, and technical sheets for contractors and retailers.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="page" style="margin-top:32px">
+  <h2>Contact Us</h2>
+  <div class="grid" style="grid-template-columns:1fr 360px;gap:18px;margin-top:12px">
+    <div class="card">
+      <form id="contactForm" onsubmit="sendForm(event)">
+        <div class="row">
+          <input type="text" id="name" placeholder="Your name" required />
+          <input type="email" id="email" placeholder="Email" required />
+        </div>
+        <input type="text" id="company" placeholder="Company (optional)" />
+        <select id="subject">
+          <option>General enquiry</option>
+          <option>Sample request</option>
+          <option>Private label</option>
+          <option>Technical support</option>
+        </select>
+        <textarea id="message" rows="6" placeholder="Message..."></textarea>
+        <div style="display:flex;gap:8px;align-items:center">
+          <button class="btn" type="submit">Send Message</button>
+          <div style="color:var(--muted);font-size:13px">Or email <a href="mailto:sales@sorthpaint.com">sales@sorthpaint.com</a></div>
+        </div>
+      </form>
+    </div>
+
+    <aside class="card">
+      <h3 style="margin-top:0">Factory Address</h3>
+      <p style="color:var(--muted);margin-bottom:6px">Sorth Paint Manufacturing Pvt Ltd<br>Unit 12, Industrial Park<br>City — Pin code</p>
+      <p style="font-weight:700;margin:0">Phone: +91 98765 43210</p>
+    </aside>
+  </div>
+</section>
+
+  </main>  <footer>
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div style="font-weight:700">Sorth Paint</div>
+        <div style="color:var(--muted)">© Sorth Paint — Manufactured with care • All rights reserved</div>
+      </div>
+    </div>
+  </footer>  <script>
+    // Simple SPA routing (hash-based)
+    function showPage(hash){
+      const pages = document.querySelectorAll('.page');
+      pages.forEach(p=>p.style.display='none');
+      const id = (hash||'#home').replace('#','');
+      const el = document.getElementById(id);
+      if(el) el.style.display='block';
+      window.scrollTo({top:0,behavior:'smooth'});
+    }
+    window.addEventListener('hashchange',()=>showPage(location.hash));
+    showPage(location.hash);
+
+    // Example: openProduct (navigate to services and optionally show a toast)
+    function openProduct(name){
+      location.hash = '#services';
+      setTimeout(()=>{
+        alert('Selected product: '+name + '\nContact sales@sorthpaint.com for technical sheets and bulk pricing.');
+      },200);
+    }
+
+    // contact form: build mailto link (no backend). You can replace with real endpoint later.
+    function sendForm(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+      const company = document.getElementById('company').value;
+      const subject = document.getElementById('subject').value;
+      const message = document.getElementById('message').value;
+      const body = encodeURIComponent('Name: '+name+'\nEmail: '+email+'\nCompany: '+company+'\n\nMessage:\n'+message);
+      const mailto = 'mailto:sales@sorthpaint.com?subject='+encodeURIComponent(subject+' - Enquiry from '+name)+'&body='+body;
+      window.location.href = mailto;
+    }
+
+    // small enhancement: make header links update hash
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',()=>{
+        // allow hashchange handler
+      });
+    });
+  </script></body>
+</html>
